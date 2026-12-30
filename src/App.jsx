@@ -1,0 +1,20 @@
+import {BrowserRouter,Routes,Route} from "react-router-dom";
+import Home from "./pages/Home";
+import CreatePost from "./components/CreatePost";
+import EditPost from "./components/EditPost";
+import "./App.css";
+function App() {
+    return (
+        <div>
+            <BrowserRouter>
+                <Routes>
+                    <Route path="/" element={<Home/>}></Route>
+                    <Route path="/create" element={<CreatePost/>}></Route>
+                    <Route path="/edit/:id" element={<EditPost/>}></Route>
+                </Routes>
+            </BrowserRouter>
+        </div>
+    );
+}
+
+export default App;
